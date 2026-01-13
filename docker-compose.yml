@@ -1,0 +1,9 @@
+version: '3.2'
+services:
+  prometheus-report:
+    image: prometheus-report:latest
+    container_name: prometheus-report
+    volumes:
+       # 配置文件
+      - ./config.yaml:/app/export/config.yaml:ro
+    restart: "no"

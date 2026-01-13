@@ -1,0 +1,93 @@
+# email:
+#   sender: feelzhou2004@163.com
+#   port: 465
+#   code: GVtesWQatw9tB6Hb
+#   receer: 2065594589@qq.com
+#   server: smtp.163.com
+#   subject: 汇总报告
+#   content: Hello zhoujunjie
+
+# prometheus:
+#   enable: true
+#   # 支持多个 Prometheus 地址（保留旧的 url 兼容）
+#   urls:
+#     - "http://192.168.10.35:9090"
+#     # - "http://192.168.1.225:30901"
+#   # 支持多个匹配规则（保留旧的 match 兼容）
+#   matches:
+#     - 'job=~"node_exporter"'
+#     # - 'env=~"cbw"'
+#   timeout: 5000      # 请求超时时间，单位秒
+#   step: "30m"
+#   insecure: "false"
+#   report_mode: "aggregate"  # aggregate: 汇总到一个文件; split: 每组合一个文件
+
+# zabbix:
+#   enable: false
+#   db_type: 'postgres'  # 可选: mysql / postgres
+#   host: '192.168.10.244'
+#   port: 5432
+#   user: 'zabbix'
+#   password: 'zabbix1234'
+#   database: 'zabbix'
+#   charset: 'utf8mb4'
+
+
+
+# email:
+#   sender: junjie.zhou@ruipos.com
+#   port: 587
+#   code: ruipos@new2020
+#   receer: 2065594589@qq.com
+#   server: smtp.ruipos.com
+#   subject: 汇总报告
+#   content: Hello zhoujunjie
+# prometheus:
+#   enable: false
+#   urls:
+#    - http://192.168.1.224:30901
+#   matches:
+#    - job=~"node-exporter"
+#   timeout: 10
+#   step: 5m
+#   insecure: 'false'
+#   report_mode: aggregate
+# zabbix:
+#   enable: true
+#   db_type: mysql  # 可选: mysql / postgres
+#   host: 192.168.1.225
+#   port: 3306
+#   user: zabbix
+#   password: '123456'
+#   database: zabbix
+#   charset: utf8mb4
+
+
+email:
+  sender: junjie.zhou@ruipos.com
+  port: 587
+  code: ruipos@new2020
+  receer: 2065594589@qq.com
+  server: smtp.ruipos.com
+  insecure: 'true'
+  subject: 汇总报告
+  content: Hello zhoujunjie
+prometheus:
+  enable: true
+  urls:
+   - http://192.168.1.224:30901
+  matches:
+   - job=~"node-exporter"
+  timeout: 10
+  step: 5m
+  insecure: 'false'
+  report_mode: aggregate
+zabbix:
+  enable: false
+  db_type: mysql  # 可选: mysql / postgres
+  host: 192.168.1.225
+  port: 3306
+  user: zabbix
+  password: '123456'
+  database: zabbix
+  charset: utf8mb4
